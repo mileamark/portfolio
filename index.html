@@ -631,6 +631,78 @@
             max-width: 600px;
         }
 
+        /* CERTIFICATIONS */
+        .certifications {
+            background: linear-gradient(180deg, var(--dark) 0%, #0d1225 100%);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+
+        .cert-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .cert-card:hover {
+            border-color: rgba(31, 176, 197, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .cert-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(31, 176, 197, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--teal);
+        }
+
+        .cert-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .cert-info {
+            flex: 1;
+        }
+
+        .cert-name {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .cert-issuer {
+            font-size: 0.82rem;
+            color: var(--teal);
+            margin-bottom: 0.15rem;
+        }
+
+        .cert-date {
+            font-size: 0.75rem;
+            color: var(--gray-600);
+        }
+
+        @media (max-width: 640px) {
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
         /* CONTACT */
         .contact {
             background: linear-gradient(180deg, var(--dark) 0%, #080b16 100%);
@@ -924,6 +996,7 @@
         <li><a href="#about" onclick="closeMenu()">About</a></li>
         <li><a href="#work" onclick="closeMenu()">Work</a></li>
         <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+        <li><a href="#certifications" onclick="closeMenu()">Certifications</a></li>
         <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
@@ -1262,6 +1335,86 @@
                 <div class="timeline-role">Graphic Designer & Marketing Specialist</div>
                 <div class="timeline-company">Happy Tour — Corporate & Leisure Travel Agency</div>
                 <div class="timeline-desc">Led graphic design for co-branded campaigns with Disneyland Paris, adhering to Disney's global brand standards while meeting the agency's visual identity requirements.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certifications" id="certifications">
+    <div class="section-container">
+        <p class="section-label fade-in">Certifications</p>
+        <h2 class="section-title fade-in">Continuous learning</h2>
+        <div class="cert-grid fade-in">
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Graphic Design Masterclass — Learn GREAT Design</div>
+                    <div class="cert-issuer">Udemy</div>
+                    <div class="cert-date">Issued June 2026</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Claude AI: The AI Assistant You'll Actually Use</div>
+                    <div class="cert-issuer">Udemy</div>
+                    <div class="cert-date">Issued May 2026</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Adobe Illustrator — Advanced Training Course</div>
+                    <div class="cert-issuer">Udemy</div>
+                    <div class="cert-date">Issued May 2024</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">GDPR Essentials Course</div>
+                    <div class="cert-issuer">Evalian</div>
+                    <div class="cert-date">Issued March 2024</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Microsoft Project for the Web</div>
+                    <div class="cert-issuer">Udemy</div>
+                    <div class="cert-date">Issued January 2024</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Google Analytics for Beginners</div>
+                    <div class="cert-issuer">Google</div>
+                    <div class="cert-date">Issued January 2023</div>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-name">Fundamental Notions in Digital Marketing</div>
+                    <div class="cert-issuer">Google</div>
+                    <div class="cert-date">Issued November 2019</div>
+                </div>
             </div>
         </div>
     </div>
